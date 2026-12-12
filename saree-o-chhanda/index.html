@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>শাড়ি ও ছন্দ · স্মৃতি বস্ত্রালয়</title>
+<meta name="claude:search" content="A demo digital saree showroom for a fictional Bengali shop. Short vertical films show one woman wearing each saree in a different setting: a Jaipur palace staircase, Ladakh, a sunset beach, spring in Shantiniketan, a monsoon evening street, a family breakfast at home and a Durga Puja night. Maroon and gold, Bengali and Hindi, with a WhatsApp enquiry button and a plain-fabric view.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Noto+Serif+Bengali:wght@600;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FFF8EE,#170910);--card:light-dark(#fff,#26111a);--ink:light-dark(#2B1A1A,#f6e9d6);--mut:light-dark(#7a6660,#c7b0a2);--line:light-dark(#ecdcc6,#43252e);--m:#5B0F22;--m2:light-dark(#5B0F22,#e8c26a);--g:#C9962E;--g2:#E8C26A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hind Siliguri","Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Noto Serif Bengali","Noto Sans Devanagari",serif;line-height:1.1;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--g2);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--m);color:#f8ead2}
+.top .wrap{display:flex;align-items:center;gap:12px;padding-block:10px}
+.top img{width:44px;height:44px;border-radius:50%;border:2px solid var(--g2);object-fit:cover}
+.top b{display:block;font:700 19px/1.1 "Noto Serif Bengali","Noto Sans Devanagari",serif}
+.top small{opacity:.8;font-size:13px}
+.top .sp{flex:1}
+.lang{background:transparent;border:1.5px solid var(--g2);color:var(--g2);border-radius:99px;padding:8px 16px;min-height:44px;font-weight:600}
+.rib{background:var(--g2);color:#3a1208;text-align:center;font-size:13px;font-weight:600;padding:5px 12px}
+</style>
+<header class="top"><div class="wrap">
+<img src="img/logo.jpg" alt="">
+<div><b data-t="shop">স্মৃতি বস্ত্রালয়</b><small data-t="place">বেনাচিতি, দুর্গাপুর</small></div>
+<span class="sp"></span>
+<button class="lang" id="lang">हिंदी</button>
+</div></header>
+<div class="rib" data-t="rib">নমুনা শোরুম · কাল্পনিক দোকান · CraftVanta-র কাজ</div>
+
+<style>
+.stagew{background:#12040a}
+#stage{position:relative;margin:0 auto;width:min(100%,calc(86svh * 9 / 16));aspect-ratio:9/16;overflow:hidden;background:#000;color:#fff}
+#stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s}
+#stage video.out{opacity:0}
+#stage::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(15,3,8,.55),rgba(15,3,8,0) 22%,rgba(15,3,8,0) 58%,rgba(15,3,8,.82))}
+.ov{position:absolute;z-index:2;left:0;right:0;padding:0 16px}
+.ttl{top:16px;text-align:center;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.ttl h1{font-size:clamp(32px,8vw,48px);font-weight:800}
+.ttl p{margin:4px 0 0;font-size:16px;font-weight:600;color:#ffe8b8}
+.bars{position:absolute;z-index:3;top:6px;left:10px;right:10px;display:flex;gap:4px}
+.bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.3);overflow:hidden}
+.bars i b{display:block;height:100%;width:0;background:var(--g2)}
+.bot{bottom:16px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.where{font-size:14px;font-weight:700;color:var(--g2);letter-spacing:.02em}
+.poem{margin:0;font:600 clamp(17px,4.6vw,21px)/1.45 "Noto Serif Bengali","Noto Sans Devanagari",serif;text-shadow:0 2px 10px rgba(0,0,0,.8);max-width:520px}
+.row{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.tag{background:rgba(20,4,10,.6);backdrop-filter:blur(6px);border:1px solid rgba(232,194,106,.5);border-radius:99px;padding:8px 14px;font-size:14px}
+.tag em{font-style:normal;color:var(--g2);font-weight:700}
+.realb{background:var(--g2);color:#3a1208;border:0;border-radius:99px;padding:8px 16px;min-height:44px;font-weight:700;font-size:14px}
+.ctl{position:absolute;z-index:3;top:96px;right:10px;display:flex;flex-direction:column;gap:8px}
+.ctl button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(20,4,10,.5);backdrop-filter:blur(6px);color:#fff;font-size:18px;display:grid;place-items:center}
+.nav{position:absolute;z-index:2;top:22%;bottom:34%;width:30%;border:0;background:none}
+.nav.p{left:0}.nav.n{right:0}
+.greet{position:absolute;z-index:3;left:12px;right:12px;bottom:34%;text-align:center;opacity:0;transform:translateY(12px);transition:opacity .8s,transform .8s;pointer-events:none}
+.greet.on{opacity:1;transform:none}
+.greet b{display:inline-block;font:800 clamp(22px,6vw,30px)/1.35 "Noto Serif Bengali","Noto Sans Devanagari",serif;color:#fff3d6;text-shadow:0 2px 14px rgba(0,0,0,.85),0 0 30px rgba(201,150,46,.6);padding:10px 16px;border-top:1.5px solid var(--g2);border-bottom:1.5px solid var(--g2);background:rgba(40,8,16,.35)}
+</style>
+<section class="stagew">
+<div id="stage">
+<video id="vA" playsinline muted preload="auto"></video>
+<video id="vB" playsinline muted preload="auto" class="out"></video>
+<div class="bars" id="bars"></div>
+<div class="ov ttl"><h1 data-t="t1">শাড়ি ও ছন্দ</h1><p data-t="t2">প্রতিটা শাড়ির নিজের ঠিকানা</p></div>
+<button class="nav p" id="prev" aria-label="আগের"></button><button class="nav n" id="next" aria-label="পরের"></button>
+<div class="ctl"><button id="snd" aria-label="শব্দ">🔇</button><button id="pp" aria-label="থামান">❚❚</button></div>
+<div class="greet" id="greet"><b data-t="greet">স্মৃতি বস্ত্রালয়ের পক্ষ থেকে<br>শারদীয়ার শুভেচ্ছা</b></div>
+<div class="ov bot">
+<span class="where" id="where"></span>
+<p class="poem" id="poem"></p>
+<div class="row"><span class="tag" id="tag"></span><button class="realb" id="real" data-t="real">আসল কাপড় দেখুন</button></div>
+</div>
+</div>
+</section>
+
+<style>
+.pick{padding:26px 0 6px}
+.pick h2{font-size:clamp(24px,5vw,32px);color:var(--m2)}
+.pick .sub{color:var(--mut);margin:4px 0 14px;font-size:15px}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px}
+.ep{flex:none;width:132px;scroll-snap-align:start;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:0;overflow:hidden;text-align:start;position:relative}
+.ep img{width:100%;aspect-ratio:9/14;object-fit:cover;display:block}
+.ep div{padding:7px 9px 9px}
+.ep b{display:block;font-size:14px;line-height:1.3}
+.ep small{color:var(--mut);font-size:13px;line-height:1.3;display:block}
+.ep s{position:absolute;top:8px;left:8px;text-decoration:none;background:var(--g2);color:#3a1208;font-size:12px;font-weight:700;border-radius:99px;padding:2px 8px}
+.ep[aria-pressed=true]{border-color:var(--g);box-shadow:0 6px 18px rgba(201,150,46,.35)}
+</style>
+<section class="pick"><div class="wrap">
+<h2 data-t="p1">সাতটা ছন্দ, ছ'টা শাড়ি</h2>
+<p class="sub" data-t="p1s">যেকোনোটায় ছুঁয়ে দেখুন। ভিডিও শেষ হলে পরেরটা নিজেই চলবে।</p>
+<div class="rail" id="rail"></div>
+</div></section>
+
+<style>
+.cap{padding:30px 0;text-align:center}
+.cap blockquote{margin:0 auto;max-width:720px;border-top:1px solid var(--g);border-bottom:1px solid var(--g);padding:24px 8px}
+.cap b{display:block;font:800 clamp(26px,6vw,40px)/1.25 "Noto Serif Bengali","Noto Sans Devanagari",serif;color:var(--m2)}
+.cap span{display:block;margin-top:10px;font-size:clamp(17px,4vw,20px);color:var(--mut)}
+.act{text-align:center;padding:0 0 34px}
+.wa{display:inline-flex;align-items:center;gap:10px;background:#1f8f4e;color:#fff;text-decoration:none;font-weight:700;font-size:17px;border-radius:99px;padding:14px 26px;min-height:52px;box-shadow:0 8px 22px rgba(31,143,78,.35)}
+.wa svg{width:24px;height:24px;flex:none}
+.act p{color:var(--mut);font-size:14px;margin:12px auto 0;max-width:460px}
+</style>
+<section class="cap"><div class="wrap"><blockquote>
+<b data-t="c1">শাড়ি যাই হোক, ছন্দ হাজারটা।</b>
+<span data-t="c2">আমরা দেখালাম একটা, বাকিগুলো খুঁজে নেবেন আপনি।</span>
+</blockquote></div></section>
+<section class="act"><div class="wrap">
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm6.4 17.6c-.3.8-1.6 1.5-2.2 1.6-.6.1-1.3.1-2.1-.1-3.6-1.2-6-4.5-6.2-4.8-.2-.2-1.4-1.9-1.4-3.6s.9-2.5 1.2-2.9c.3-.3.7-.4.9-.4h.7c.2 0 .5 0 .8.6l1.1 2.6c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.4.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.4.2.6.1.8-.1l1-1.2c.2-.3.5-.3.8-.2l2.5 1.2c.3.2.5.2.6.4.1.1.1.9-.4 1.6z"/></svg><span data-t="wa">এই শাড়িটা নিয়ে WhatsApp-এ জিজ্ঞেস করুন</span></a>
+<p data-t="was">মেসেজে শাড়ির কোড লেখা থাকবে, তাই দোকান বুঝবে আপনি ঠিক কোনটা দেখেছেন।</p>
+</div></section>
+
+<style>
+.own{background:var(--m);color:#f8ead2;padding:34px 0 38px}
+.own h2{font-size:clamp(24px,5vw,32px);color:var(--g2)}
+.own .k{font-size:14px;opacity:.75;margin:0 0 6px}
+.own ol{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.own li{border-top:2px solid var(--g2);padding-top:12px}
+.own li b{display:block;font-size:18px;color:#fff;margin-bottom:4px}
+.own li span{opacity:.85;font-size:15px}
+footer{padding:22px 0 30px;color:var(--mut);font-size:13px;text-align:center}
+footer a{color:var(--m2);font-weight:700}
+</style>
+<section class="own"><div class="wrap">
+<p class="k" data-t="ok">দোকানদারের জন্য</p>
+<h2 data-t="oh">এই পাতা দোকানের কী কাজে লাগে</h2>
+<ol id="own"></ol>
+</div></section>
+<footer><div class="wrap">
+<p data-t="f1">স্মৃতি বস্ত্রালয় একটি কাল্পনিক দোকান। ভিডিওগুলো AI দিয়ে তৈরি; ছবি, দাম আর ঠিকানা নমুনা।</p>
+<p><span data-t="f2">নমুনা বানিয়েছে</span> <a href="https://wa.me/918001195515" target="_blank" rel="noopener">CraftVanta</a> · WhatsApp 8001195515</p>
+</div></footer>
+
+<style>
+#dlg{position:fixed;inset:0;z-index:20;background:rgba(10,2,6,.82);display:none;align-items:center;justify-content:center;padding:16px}
+#dlg.on{display:flex}
+#dlg .box{background:#fffaf2;color:#2B1A1A;border-radius:18px;max-width:440px;width:100%;overflow:hidden}
+#dlg img{width:100%;max-height:62svh;object-fit:contain;background:#fff;display:block}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#fff}.pics.one{grid-template-columns:1fr}.pics.one figure:first-child{display:none}.pics figure{margin:0}.pics img{height:52svh;object-fit:cover!important}.pics.one img{height:auto;object-fit:contain!important}.pics figcaption{font-size:13px;text-align:center;padding:4px;color:#6d5a52}
+#dlg .bd{padding:14px 16px 16px}
+#dlg b{display:block;font-size:18px}
+#dlg p{margin:6px 0 12px;font-size:14px;color:#6d5a52}
+#dlg button{width:100%;background:var(--m);color:#fbe9c8;border:0;border-radius:12px;min-height:48px;font-weight:700}
+</style>
+<div id="dlg" role="dialog" aria-modal="true"><div class="box"><div class="pics" id="pics"><figure><img id="dimg0" alt=""><figcaption data-t="worn">পরে দেখতে</figcaption></figure><figure><img id="dimg" alt=""><figcaption data-t="cloth">আসল কাপড়</figcaption></figure></div><div class="bd"><b id="dname"></b><p id="dnote"></p><button id="dclose" data-t="close">বন্ধ করুন</button></div></div></div>
+
+<script>
+{
+const WA='918001195515';
+const S=[
+{img:'c4',w:'c4w',bn:'ফুলেল তাঁত',hi:'फूलों वाली तांत',p:1850},
+{img:'w3',bn:'লালপাড় হ্যান্ডলুম',hi:'लाल बॉर्डर हैंडलूम',p:3650},
+{img:'c3',w:'c3w',bn:'ময়ূরকণ্ঠী সিল্ক',hi:'मोरपंखी सिल्क',p:2950},
+{img:'purple',bn:'বেগুনি সিল্ক',hi:'बैंगनी सिल्क',p:6200},
+{img:'hero',bn:'রানি গোলাপি বেনারসি',hi:'रानी गुलाबी बनारसी',p:7200},
+{img:'c5',w:'c5w',bn:'কালো-সোনালি কাতান',hi:'काली-सुनहरी कतान',p:5400}];
+const E=[
+{v:'jaipur',s:3,bn:'রাজপ্রাসাদের সিঁড়ি, জয়পুর',hi:'राजमहल की सीढ़ियाँ, जयपुर',pb:'আজ এই শাড়ি উঠল জয়পুরের রাজপ্রাসাদের সিঁড়ি বেয়ে, ভোরের সোনালি আলোয়…',ph:'आज यह साड़ी चढ़ी जयपुर के राजमहल की सीढ़ियाँ, सुबह की सुनहरी धूप में…'},
+{v:'ladakh2',s:2,bn:'লাদাখ, পৃথিবীর ছাদ',hi:'लद्दाख, दुनिया की छत',pb:'আজ এই শাড়ি পৌঁছল পৃথিবীর ছাদে, লাদাখের হাওয়া আর রোদে…',ph:'आज यह साड़ी पहुँची दुनिया की छत पर, लद्दाख की हवा और धूप में…'},
+{v:'beach',s:0,bn:'সূর্যাস্তের সমুদ্র',hi:'सूर्यास्त का समंदर',pb:'আজ এই শাড়ি হাঁটল সমুদ্রের ধারে, সূর্যাস্তের লাল আভায়…',ph:'आज यह साड़ी चली समंदर किनारे, सूर्यास्त की लाल आभा में…'},
+{v:'shanti',s:1,bn:'বসন্তের শান্তিনিকেতন',hi:'वसंत का शांतिनिकेतन',pb:'আজ এই শাড়ি বেড়াতে গেল বসন্তের শান্তিনিকেতনে, পলাশের রঙে রং মিলিয়ে…',ph:'आज यह साड़ी घूमने गई वसंत के शांतिनिकेतन, पलाश के रंग से रंग मिलाकर…'},
+{v:'rain',s:5,bn:'বর্ষার সন্ধ্যা',hi:'बरसात की शाम',pb:'আজ এই শাড়ি অফিস থেকে ফিরল বর্ষার সন্ধ্যায়, ছাতার নিচে বৃষ্টির ছন্দে…',ph:'आज यह साड़ी दफ़्तर से लौटी बरसात की शाम, छाते के नीचे बारिश की लय में…'},
+{v:'home',s:0,bn:'ঘরের সকাল',hi:'घर की सुबह',pb:'আর সমুদ্রের সেই শাড়িই আজ ঘরের সকালে, লুচি আর চায়ের টেবিলে…',ph:'और समंदर वाली वही साड़ी आज घर की सुबह, नाश्ते की मेज़ पर…',same:1},
+{v:'puja',s:4,bn:'পুজোর রাত',hi:'पूजा की रात',pb:'আজ এই শাড়ি গেল পুজোর রাতে, ধুনোর গন্ধ আর ঢাকের তালে…',ph:'आज यह साड़ी पहुँची पूजा की रात में, धुनुची की खुशबू और ढाक की ताल पर…',greet:5.4}];
+const T={
+bn:{shop:'স্মৃতি বস্ত্রালয়',place:'বেনাচিতি, দুর্গাপুর',rib:'নমুনা শোরুম · কাল্পনিক দোকান · CraftVanta-র কাজ',t1:'শাড়ি ও ছন্দ',t2:'প্রতিটা শাড়ির নিজের ঠিকানা',real:'আসল কাপড় দেখুন',p1:"সাতটা ছন্দ, ছ'টা শাড়ি",p1s:'যেকোনোটায় ছুঁয়ে দেখুন। ভিডিও শেষ হলে পরেরটা নিজেই চলবে।',same:'ভিন্ন অনুভূতি',c1:'শাড়ি যাই হোক, ছন্দ হাজারটা।',c2:'আমরা দেখালাম একটা, বাকিগুলো খুঁজে নেবেন আপনি।',wa:'এই শাড়িটা নিয়ে WhatsApp-এ জিজ্ঞেস করুন',was:'মেসেজে শাড়ির কোড লেখা থাকবে, তাই দোকান বুঝবে আপনি ঠিক কোনটা দেখেছেন।',ok:'দোকানদারের জন্য',oh:'এই পাতা দোকানের কী কাজে লাগে',f1:'স্মৃতি বস্ত্রালয় একটি কাল্পনিক দোকান। ভিডিওগুলো AI দিয়ে তৈরি; ছবি, দাম আর ঠিকানা নমুনা।',f2:'নমুনা বানিয়েছে',close:'বন্ধ করুন',code:'ছন্দ',note:'আসল কাপড়ের ছবিতে কোনো পটভূমি নেই, রং বদলানো হয়নি। শাড়ি যেমন, ছবি তেমন।',worn:'পরে দেখতে',cloth:'আসল কাপড়',lang:'हिंदी',greet:'স্মৃতি বস্ত্রালয়ের পক্ষ থেকে<br>শারদীয়ার শুভেচ্ছা',
+msg:(n,c,w)=>`নমস্কার স্মৃতি বস্ত্রালয়, "শাড়ি ও ছন্দ"-তে দেখা ${n} (কোড ${c}) শাড়িটা নিয়ে জানতে চাই। যে ছন্দে দেখেছি: ${w}।`,
+own:[['প্রতি সপ্তাহে নতুন ছন্দ','নতুন মাল এলেই নতুন শাড়ি, নতুন জায়গা। পাতা কখনো পুরনো লাগে না।'],['কোনো ক্যামেরাম্যান লাগে না','দোকানের শাড়ির একটা মোবাইল ছবি থেকেই এমন ভিডিও তৈরি হয়।'],['প্রতিটা খোঁজ গোনা যায়','প্রতিটা WhatsApp মেসেজে শাড়ির কোড আসে। কোন শাড়ি কত লোক খুঁজছে, নিজেই দেখতে পাবেন।'],['শাড়ি যেমন, ছবি তেমন','"আসল কাপড়" বোতামে শাড়িটা ঠিক যেমন আছে তেমন দেখা যায়।']]},
+hi:{shop:'स्मृति वस्त्रालय',place:'बेनाचिती, दुर्गापुर',rib:'डेमो शोरूम · काल्पनिक दुकान · CraftVanta का काम',t1:'साड़ी और छंद',t2:'हर साड़ी का अपना ठिकाना',real:'असली कपड़ा देखें',p1:'सात छंद, छह साड़ियाँ',p1s:'किसी पर भी छूकर देखें। वीडियो ख़त्म होते ही अगला अपने-आप चलेगा।',same:'अलग एहसास',c1:'साड़ी कोई भी हो, छंद हज़ार।',c2:'हमने एक दिखाया, बाकी आप ख़ुद ढूँढ लेंगी।',wa:'इस साड़ी के बारे में WhatsApp पर पूछें',was:'मैसेज में साड़ी का कोड होगा, इसलिए दुकान समझ जाएगी कि आपने कौन-सी देखी।',ok:'दुकानदार के लिए',oh:'यह पेज दुकान के किस काम आता है',f1:'स्मृति वस्त्रालय एक काल्पनिक दुकान है। वीडियो AI से बने हैं; तस्वीरें, दाम और पता नमूना हैं।',f2:'डेमो बनाया',close:'बंद करें',code:'छंद',note:'असली कपड़े की तस्वीर में कोई पृष्ठभूमि नहीं, रंग नहीं बदला गया। साड़ी जैसी है, तस्वीर वैसी।',worn:'पहनकर',cloth:'असली कपड़ा',lang:'বাংলা',greet:'स्मृति वस्त्रालय की ओर से<br>शारदीय शुभकामनाएँ',
+msg:(n,c,w)=>`नमस्ते स्मृति वस्त्रालय, "साड़ी और छंद" में देखी ${n} (कोड ${c}) साड़ी के बारे में जानना है। जिस छंद में देखी: ${w}।`,
+own:[['हर हफ़्ते नया छंद','नया माल आते ही नई साड़ी, नई जगह। पेज कभी पुराना नहीं लगता।'],['कैमरामैन की ज़रूरत नहीं','दुकान की साड़ी की एक मोबाइल फ़ोटो से ही ऐसा वीडियो बनता है।'],['हर पूछताछ गिनी जा सकती है','हर WhatsApp मैसेज में साड़ी का कोड आता है। कौन-सी साड़ी कितने लोग ढूँढ रहे हैं, ख़ुद देख सकते हैं।'],['साड़ी जैसी, तस्वीर वैसी','"असली कपड़ा" बटन में साड़ी ठीक वैसी दिखती है जैसी है।']]}};
+let lang='bn',ei=0,muted=true,paused=false,cur=0;
+try{if(localStorage.getItem('chh-lang')==='hi')lang='hi'}catch(e){}
+const $=id=>document.getElementById(id);
+const num=n=>n.toLocaleString(lang==='bn'?'bn-IN':'en-IN');
+const code=s=>T[lang].code+'-'+num(s+1);
+const V=[$('vA'),$('vB')];
+$('bars').innerHTML=E.map(()=>'<i><b></b></i>').join('');
+const bars=[...$('bars').querySelectorAll('b')];
+function info(){const e=E[ei],s=S[e.s],t=T[lang];
+ $('where').textContent=e[lang];$('poem').textContent=e[lang==='bn'?'pb':'ph'];
+ $('tag').innerHTML=`<em>${code(e.s)}</em> · ${s[lang]} · ₹${num(s.p)}`;
+ $('wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(t.msg(s[lang],code(e.s),e[lang]));
+ bars.forEach((b,i)=>b.style.width=i<ei?'100%':'0');
+ [...$('rail').children].forEach((c,i)=>c.setAttribute('aria-pressed',i===ei))}
+function show(i){ei=(i+E.length)%E.length;const nv=V[1-cur],ov=V[cur];
+ nv.src='vid/'+E[ei].v+'.mp4';nv.poster='vid/'+E[ei].v+'.jpg';nv.muted=muted;nv.currentTime=0;
+ const p=nv.play();if(p)p.catch(()=>{});nv.classList.remove('out');ov.classList.add('out');setTimeout(()=>ov.pause(),450);cur=1-cur;paused=false;$('pp').textContent='❚❚';
+ $('greet').classList.remove('on');info()}
+V.forEach((v,k)=>{v.addEventListener('timeupdate',()=>{if(k!==cur)return;const d=v.duration||10;bars[ei].style.width=(v.currentTime/d*100)+'%';const g=E[ei].greet;$('greet').classList.toggle('on',!!g&&v.currentTime>=g)});
+ v.addEventListener('ended',()=>{if(k===cur)show(ei+1)})});
+function rail(){$('rail').innerHTML=E.map((e,i)=>`<button class="ep" data-i="${i}" aria-pressed="${i===ei}"><img src="vid/${e.v}.jpg" alt="" loading="lazy">${e.same?`<s>${T[lang].same}</s>`:''}<div><b>${e[lang]}</b><small>${code(e.s)} · ${S[e.s][lang]}</small></div></button>`).join('')}
+function own(){$('own').innerHTML=T[lang].own.map(o=>`<li><b>${o[0]}</b><span>${o[1]}</span></li>`).join('')}
+function texts(){document.documentElement.lang=lang;const t=T[lang];document.querySelectorAll('[data-t]').forEach(e=>{const v=t[e.dataset.t];if(typeof v==='string'){if(e.dataset.t==='greet')e.firstElementChild?e.innerHTML='<b>'+v+'</b>':0;else e.textContent=v}});$('greet').innerHTML='<b>'+t.greet+'</b>';$('lang').textContent=t.lang;rail();own();info()}
+$('rail').addEventListener('click',e=>{const b=e.target.closest('.ep');if(b){show(+b.dataset.i);$('stage').scrollIntoView({behavior:'smooth',block:'start'})}});
+$('prev').addEventListener('click',()=>show(ei-1));$('next').addEventListener('click',()=>show(ei+1));
+$('snd').addEventListener('click',()=>{muted=!muted;V.forEach(v=>v.muted=muted);$('snd').textContent=muted?'🔇':'🔊';if(!paused){const p=V[cur].play();if(p)p.catch(()=>{})}});
+$('pp').addEventListener('click',()=>{const v=V[cur];if(v.paused){const p=v.play();if(p)p.catch(()=>{});paused=false;$('pp').textContent='❚❚'}else{v.pause();paused=true;$('pp').textContent='▶'}});
+$('lang').addEventListener('click',()=>{lang=lang==='bn'?'hi':'bn';try{localStorage.setItem('chh-lang',lang)}catch(e){}texts()});
+$('real').addEventListener('click',()=>{const s=S[E[ei].s];$('dimg').src='img/'+s.img+'.jpg';$('pics').classList.toggle('one',!s.w);if(s.w)$('dimg0').src='img/'+s.w+'.jpg';$('dname').textContent=`${code(E[ei].s)} · ${s[lang]} · ₹${num(s.p)}`;$('dnote').textContent=T[lang].note;$('dlg').classList.add('on');V[cur].pause();$('dclose').focus()});
+const shut=()=>{$('dlg').classList.remove('on');if(!paused){const p=V[cur].play();if(p)p.catch(()=>{})}};
+$('dclose').addEventListener('click',shut);$('dlg').addEventListener('click',e=>{if(e.target.id==='dlg')shut()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')shut();if(e.key==='ArrowRight')show(ei+1);if(e.key==='ArrowLeft')show(ei-1)});
+texts();
+V[0].src='vid/'+E[0].v+'.mp4';V[0].poster='vid/'+E[0].v+'.jpg';const p0=V[0].play();if(p0)p0.catch(()=>{});
+}
+</script>
+</body>
+</html>
