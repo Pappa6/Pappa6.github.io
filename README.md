@@ -18,6 +18,6 @@
 
 ## India Economic Intelligence
 
-ভারতের মূল্যবৃদ্ধির সরকারি তথ্য (MoSPI, RBI), প্রতি মাসে বাংলা ও ইংরেজিতে। কোড আলাদা repository-তে: https://github.com/Pappa6/india-economic-intelligence
+ভারতের মূল্যবৃদ্ধির সরকারি তথ্য (MoSPI, RBI), প্রতি মাসে বাংলা ও ইংরেজিতে।
 
 পাতা: https://pappa6.github.io/india-economic-intelligence/
